@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Celly Privacy Policy</title>
-<meta name="description" content="Privacy Policy for the Celly app by Eftel Studio. Last updated 1 October 2026.">
+<meta name="description" content="Privacy Policy for the Celly app by Eftel Studio. Last updated 6 December 2026.">
 <link rel="canonical" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/">
 <link rel="alternate" hreflang="en" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/">
 <link rel="alternate" hreflang="it" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/it/">
@@ -40,6 +40,7 @@
   th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #ededed; vertical-align: top; }
   th { font-weight: 600; }
   .scroll { overflow-x: auto; }
+  .todo { background: #fff4d6; border-radius: 6px; padding: 2px 6px; font-size: 0.92rem; }
   footer { color: #5a5a5a; font-size: 0.9rem; }
 </style>
 </head>
@@ -51,173 +52,156 @@
 </div>
 
 <h1>Celly Privacy Policy</h1>
-<p class="updated">Last updated: 1 October 2026</p>
+<p class="updated">Last updated: 6 December 2026</p>
 
-<p>This policy explains what the Celly mobile application collects, why, where it goes, and what you can ask us to do about it. It describes the app as it actually behaves, not as a general template.</p>
+<p>This policy explains what data the Celly mobile application uses, why, where it goes, and what you can ask us to do about it. It describes the app as it actually behaves, not as a general template.</p>
 
 <h2>Who we are</h2>
 <address>
-<strong>Eftel Studio</strong> — provider of Celly and data controller<br>
+<strong>Eftel Studio</strong>, provider of Celly and data controller<br>
 Via Cisa Sud 38<br>
 Santo Stefano di Magra (SP)<br>
 Italy<br>
 <a href="mailto:cellyskinfood@gmail.com">cellyskinfood@gmail.com</a>
 </address>
-<p>The same address handles privacy requests, support and general contact. We have not appointed a Data Protection Officer.</p>
+<p>The same address handles privacy requests, support and general contact. We have not appointed a Data Protection Officer (DPO).</p>
 
 <h2>What Celly is</h2>
-<p>Celly is a skin and wellness application. It offers skin analysis from a photo you take, scanning of foods and products, a diary, personalised suggestions, multi-day regeneration cycles and environmental context such as local weather.</p>
+<p>Celly helps you understand cosmetics. You scan a product's barcode, or photograph or type its ingredient list, and the app shows you the product, its ingredients, a score, higher-scoring alternatives and the recall notices published by the European Union.</p>
 <div class="note">
-<p><strong>Celly is not a medical service.</strong> It does not diagnose, treat, cure or prevent any condition, and nothing it shows you is medical advice. Scores, readings and suggestions are estimates produced by software for general wellness purposes. If something about your skin concerns you, speak to a doctor or dermatologist.</p>
+<p><strong>The score is an opinion, not medical advice.</strong> It is based on public scientific and regulatory sources, such as the lists of the EU Cosmetics Regulation and the official classifications of substances. It does not say that a product is safe or dangerous for you and it does not replace the advice of a doctor or a pharmacist.</p>
 </div>
+
+<h2>In short</h2>
+<ul>
+<li>We do not ask for an email or a password to use Celly.</li>
+<li>Your name, your answers, your scan history and your saved products <strong>stay on your phone</strong>.</li>
+<li>No photo (label, product or anything else) is uploaded to our servers.</li>
+<li>We use no analytics, crash reporting, advertising or tracking tools, and we do not sell data.</li>
+<li>We do not use your location.</li>
+</ul>
 
 <h2>Your Celly account</h2>
 <ul>
-<li>When you start using Celly, the app may automatically create an <strong>anonymous account</strong> with our backend provider, Supabase. It has no name, email or password attached — it exists so your data has an owner.</li>
-<li>You can optionally <strong>sign in with Apple or with Google</strong>, which links a permanent identity to that same account so you can recover your data. This is optional; Celly works without it.</li>
-<li>The Supabase user ID (UID) is the identifier Celly uses for your account throughout the service.</li>
-<li><strong>We never receive or store your Apple or Google password.</strong> Those providers verify you and hand Celly a token; the password never passes through the app or our systems.</li>
-<li>If you sign in with Apple or Google, we receive your <strong>email address</strong>, which is stored with your account. When you sign in with Apple you may choose Apple's private relay address instead of your real one. Celly asks Apple only for your email address. When you sign in with Google, our authentication provider also records the basic profile details Google includes in its sign-in token, such as the name and profile-picture link of that Google account.</li>
-<li>You can sign out from the Profile screen. Signing out does not delete your account or its data.</li>
+<li>When you first open Celly, the app automatically creates an <strong>anonymous account</strong> with our server provider, Supabase. This account has no name, email or password: it is only a random technical identifier (the user ID, or UID) that lets the app work securely.</li>
+<li>You can optionally <strong>sign in with Apple or Google</strong>, linking that same account to a permanent identity so you can find it again on another device. <span class="todo">[TO VERIFY: today Apple and Google sign-in exist only in the production version of the code; confirm whether it stays in the published version.]</span></li>
+<li><strong>We never receive or store your Apple or Google password.</strong> The provider verifies your identity and gives the app an access token.</li>
+<li>If you sign in with Apple, Celly asks only for your <strong>email address</strong>, and you can choose Apple's private relay address. If you sign in with Google, the app also receives the display name of the Google account: the app does not store it, but our authentication provider may record the basic profile data Google includes in its token, such as the name and a link to the profile picture. Your email and sign-in data stay only in Supabase's authentication system, linked to your account. The app shows your email only in your Profile.</li>
+<li>You can sign out from the Profile. Signing out does not delete the account and does not erase the data on your phone.</li>
 </ul>
 
-<h2>Profile information you give us</h2>
-<p>During onboarding, and whenever you edit your profile, you can provide:</p>
+<h2>Information that stays on your phone</h2>
+<p>During the initial questions, and whenever you like from the Profile, you can give: a name (optional, only used to greet you in the app), your skin and hair type, how your skin reacts, any allergies, the product categories you care about and the ingredients you want to avoid or keep an eye on. Every answer is optional.</p>
+<p>This information, your <strong>scan history</strong> (up to 200 products, with name, brand, photo and score), your <strong>saved products</strong> and the product type you confirmed for a barcode are kept <strong>only on your phone</strong>, in the app's private storage. We do not keep them on our servers. The phone also keeps a copy of the Home page and of the product photos already seen (for at most 30 days), with public catalogue data only, so the app opens faster.</p>
+
+<h2>What we send to the server when you search for or scan a product</h2>
+<p>To show you a product, the app sends to Celly's server (on Supabase):</p>
 <ul>
-<li>a name (optional — it is only used to address you in the app)</li>
-<li>age group</li>
-<li>skin type</li>
-<li>skin concerns</li>
-<li>how your skin reacts to certain foods</li>
-<li>dietary requirements and preferences</li>
-<li>your main priority</li>
+<li>the scanned <strong>barcode</strong>, or the text you search for;</li>
+<li>if you photographed or typed an ingredient list, the <strong>ingredient text</strong> (the photo is read on the phone and then deleted: only the text reaches the server);</li>
+<li>to personalise the result, <strong>only if you gave them</strong>: the ingredients you want to avoid, a preference for fragrance-free products, a few short indications about skin, scalp and hair (for example "sensitive skin" or "dry hair") and the product type;</li>
+<li>to show you higher-scoring alternatives: the barcode of the product you are looking at and, if you gave them, the preferences described above.</li>
 </ul>
-<p>This information is stored on your device and in your account on our backend, so it survives reinstalling the app and follows you if you sign in on another device. It is used to personalise what Celly shows you and nothing else.</p>
+<p>Your name is never sent with these requests. The server uses this data <strong>only to compute the answer</strong>: it does not link it to your account, does not store it in a database, and our code does not write it to logs. <span class="todo">[TO VERIFY: when the account is on, the product page and the scoring of an ingredient list travel with your account's token, which contains the identifier; the server does not read or store it. Confirm in production whether catalogue and account are on the same server.]</span></p>
+<p><strong>Product scores are saved.</strong> When you scan a product for the first time, the server computes its score and saves it in the catalogue together with the product's barcode and ingredient list, so anyone who scans it later sees the same score. This is product data, not data about you: it contains nothing that identifies you. Ingredient lists you photograph or type yourself are not saved.</p>
+<p>If a product is not yet in our catalogue, the server may look it up on Open Beauty Facts by sending <strong>only the barcode</strong>. Products found are added to our catalogue. We also keep a list of barcodes searched for and not found, without any data that identifies you, so we do not repeat the search.</p>
 
-<h2>Your cosmetic skin profile</h2>
-<p>What Celly holds about your skin is a <strong>cosmetic profile</strong>: the skin type you selected, the visible characteristics you chose from a fixed list — such as visible blemishes and marks, visible redness and uneven tone, enlarged pores, dryness or the appearance of fine lines — the change in appearance you say you notice most often, your dietary preferences, and your stated cosmetic goal.</p>
-<p>These are descriptions of how skin <em>looks</em>, not statements about a medical condition. Celly does not ask you whether you have a diagnosed condition, does not name diseases as answer options, and does not tell you that you have one. It does not diagnose, treat, monitor or infer any illness, and nothing it shows you is a medical assessment.</p>
-<p>You choose whether to provide any of it. Every field is something you type or tap yourself, and Celly does not derive it from anywhere else. We use it only to operate the features you are using — personalising suggestions, building your plan, showing your diary and tracking a cycle you started. We do not sell this information, we do not use it for advertising, and we do not share it with third parties for their own purposes.</p>
-<p>If you would rather Celly did not hold it, you can delete your account from inside the app (see <em>Deleting your account</em> below), which removes it from our backend.</p>
+<h2>The initial questions and the check against your answers</h2>
+<p><span class="todo">[TO VERIFY: this part applies only if the new initial questionnaire is in the published version; today it exists only in the test version.]</span></p>
+<p>At the end of the initial questions, and then when you open a product page, the app asks the server how many and which products contain ingredients that may not suit you. For this it sends <strong>only</strong>: the ingredient groups derived from your answers (for example "fragrance" or "lanolin"), product categories, the names of the ingredients you searched for and chose yourself (at most 20) and, for a product page, the barcode and the product's ingredient names. We do not send your name, your identifier or your answers as you gave them. The groups may still partly reveal what you answered (for example that you reported a lanolin allergy). The server uses this data only to answer and does not store it.</p>
 
-<h2>Face scanning</h2>
+<h2>Camera and photo library</h2>
 <ul>
-<li>Face analysis runs <strong>on your device</strong>, using Google ML Kit's on-device face detection. The analysis does not require an internet connection to inspect the image.</li>
-<li><strong>Your face images are never uploaded to Celly or to our backend.</strong> No photograph of you is transmitted to us or stored on our servers.</li>
-<li>Celly does <strong>not</strong> perform biometric identification. It does not build a faceprint, it cannot recognise you from a face, and it does not attempt to match you against anyone else.</li>
-<li>Scan images, progress photos you take during a cycle and any profile photo you choose may be stored <strong>locally</strong>, inside the app's own private storage area on your device, so you can compare results over time. Deleting the app removes them.</li>
-<li>Your face-scan history — the estimated readings each scan produced — is kept on your device. Our backend records only whether you have completed a face scan, and diary entries may record the estimated skin readings shown before and after an entry.</li>
-<li>Temporary frames captured while the camera guides you through a scan are written to the app's temporary storage and removed when they are no longer needed.</li>
+<li>The camera is used to read <strong>barcodes</strong> and to photograph the <strong>ingredient list</strong>. You can also pick a photo of the label from your library.</li>
+<li>The text is read <strong>on the phone</strong>, with Google ML Kit built into the app. The label photo is deleted after reading and is <strong>never uploaded</strong> to our servers.</li>
+<li>Celly does not photograph or analyse faces.</li>
 </ul>
 
-<h2>Diagnostics sent by Google ML Kit</h2>
-<p>The Google ML Kit components that perform on-device face detection and text recognition, together with the GoogleDataTransport library they rely on, may send <strong>diagnostic, performance and usage information to Google</strong> about how those components are running. According to Google's own declarations for these components, this information is not linked to your identity and is not used for tracking.</p>
-<p>This telemetry is produced by Google's software inside the app. It does not contain your photographs, your profile or your diary.</p>
+<h2>Diagnostic data sent by Google ML Kit</h2>
+<p>The Google ML Kit components that read codes and text on the phone, together with the GoogleDataTransport library they rely on, may send <strong>diagnostic, performance and usage information to Google</strong> about how those components work. According to Google, this information is not linked to your identity and is not used for tracking. It does not contain your photos or your answers.</p>
 
-<h2>Food and product scanning</h2>
-<ul>
-<li>Text recognition on labels runs <strong>on your device</strong> using Google ML Kit.</li>
-<li>When you scan a barcode, that <strong>barcode number is sent to Open Food Facts</strong>, a public food database, to look up the product.</li>
-<li><strong>No Celly account identifier is sent with that lookup.</strong> Open Food Facts receives a product code and nothing that identifies you.</li>
-</ul>
+<h2>Product photos and external links</h2>
+<p>To show product photos, the phone downloads them from our storage (Supabase) or from Open Beauty Facts: as with any web page, those servers see your device's IP address.</p>
+<p>Links to recall notices (the European Commission's Safety Gate), to sources and to Open Beauty Facts pages open in the browser: from then on, the privacy policy of the site you visit applies.</p>
 
-<h2>Product analysis</h2>
-<p>To describe a scanned product, Celly sends the product's own details — its barcode and composition, such as name, brand, category, ingredients, nutrition values and on-pack claims — together with the language of the app, to <strong>Celly's own backend</strong>. The request is made from your signed-in Celly session.</p>
-<ul>
-<li>If that product has not been analysed before, our backend sends <strong>those product details only</strong> to <strong>OpenAI</strong>, which generates a general description of the product's composition. OpenAI does <strong>not</strong> receive your account ID, your email, your profile, your skin information, your diary or any photograph.</li>
-<li>The resulting product description is stored in our backend and <strong>reused for anyone who scans the same product</strong>. It describes the product, not you, and is not linked to your account.</li>
-<li>The <strong>personalised score</strong> you see — how a product fits your profile — is calculated <strong>on your device</strong> from that product description and your profile.</li>
-</ul>
-
-<h2>Location and weather</h2>
-<p>If you allow it, Celly uses your location to show weather conditions relevant to your skin, such as UV index, humidity and temperature.</p>
-<ul>
-<li>On iOS, Celly requests <strong>reduced (approximate) location accuracy by default</strong>. It does not ask for precise location.</li>
-<li>Celly uses your approximate location only <strong>while the app is in use</strong>. It does not use background location.</li>
-<li>Before sending anything, Celly <strong>rounds your coordinates to two decimal places</strong>. What leaves your device is therefore <strong>coarse location</strong> — roughly the area you are in, not where you are.</li>
-<li>Those coarse coordinates are sent to <strong>Celly's own backend</strong>. Your device does not contact the weather provider directly. Our backend then requests environmental information — such as temperature, humidity and UV/weather conditions — from <strong>MET Norway</strong> (the Norwegian Meteorological Institute).</li>
-<li>The request to MET Norway carries <strong>no account identifier</strong>, and our backend does not associate your coordinates with your account.</li>
-<li>Celly does <strong>not store any location history</strong>. Your coordinates are not saved to our database. To avoid repeating identical requests, our backend may briefly keep the forecast for a rounded area in temporary memory, without any link to who asked for it.</li>
-<li>To display the name of your area, Celly asks <strong>Apple's system geocoding service</strong> to turn coordinates into a place name. This runs through iOS system services, which means Apple's systems may receive location data under Apple's own privacy terms.</li>
-<li>You can refuse or withdraw location permission at any time in your device settings. The weather card simply disappears.</li>
-</ul>
-
-<h2>Diary and regeneration cycles</h2>
-<p>Entries you create — scanned products with their result, and your progress through a regeneration cycle — are stored on your device and also saved to your account on our backend, so they are not lost if you reinstall or change device. They are associated with your Celly account ID and are readable only by that account.</p>
+<h2>Recalls</h2>
+<p>The recall notices you see in Celly come from Safety Gate, the European Union's rapid alert system for dangerous non-food products. The link between a notice and a product is based only on the barcode stated in the notice. For this feature the app sends nothing other than the barcode of the product you are looking at.</p>
 
 <h2>Subscriptions</h2>
 <ul>
-<li>Celly Premium is sold through the <strong>Apple App Store</strong> on iPhone and through <strong>Google Play</strong> on Android. The store handles the payment. <strong>We never see your payment card, bank details or billing address.</strong></li>
-<li>We use <strong>RevenueCat</strong> to know whether your subscription or free trial is active, renewed, cancelled or refunded, so the app can unlock the right features. On Android, purchases are also started through RevenueCat's software, which hands them to Google Play.</li>
-<li>The identifier RevenueCat holds for you is your <strong>Supabase UID</strong> — the same Celly account ID described above — together with your purchase, trial and entitlement status and the technical store information needed to verify purchases.</li>
-<li><strong>Deleting your Celly account does not cancel your subscription.</strong> Apple or Google bills you, so only the store can stop the billing. See <em>Deleting your account</em>.</li>
+<li>Celly Premium is sold through Apple's <strong>App Store</strong>, which handles payment. <strong>We never see your payment card, bank details or billing address.</strong></li>
+<li>We use <strong>RevenueCat</strong> to know whether your subscription or free trial is active, renewed, cancelled or refunded, so the app can unlock the right features.</li>
+<li>The identifier RevenueCat keeps for you is your <strong>Supabase UID</strong>, never your email or name, together with the status of your purchases, trial and entitlements and the technical store information needed to verify purchases.</li>
+<li>After a purchase the app may schedule a <strong>local reminder</strong> on the phone before renewal, and for this it asks for notification permission.</li>
+<li><strong>Deleting your Celly account does not cancel your subscription.</strong> See <em>Deleting your account</em>.</li>
 </ul>
 
 <h2>Analytics and diagnostics</h2>
-<p>Celly records a small number of <strong>first-party product events</strong> — for example that a scan happened, or that a screen was opened — and stores them in our own backend, associated with your Celly account ID. The event contents are restricted by design: names, email addresses, phone numbers, addresses, coordinates, images and tokens are rejected before an event can be written.</p>
-<p>To be explicit about what Celly does <strong>not</strong> use:</p>
+<p>Celly does <strong>not</strong> record events about how you use the app and does not use:</p>
 <ul>
-<li>no Firebase Analytics</li>
-<li>no Firebase Crashlytics</li>
-<li>no Mixpanel</li>
-<li>no Sentry</li>
-<li>no advertising identifier (IDFA) and no App Tracking Transparency prompt</li>
-<li>no cross-app or cross-site advertising tracking, and no advertising networks</li>
+<li>Firebase Analytics or Firebase Crashlytics</li>
+<li>Mixpanel, Amplitude, PostHog or Sentry</li>
+<li>Meta (Facebook) or advertising attribution SDKs</li>
+<li>the advertising identifier (IDFA) or an App Tracking Transparency prompt</li>
+<li>advertising networks or tracking across apps and websites</li>
 </ul>
-<p>The separate diagnostic telemetry produced by Google ML Kit is described above.</p>
+<p>The diagnostic telemetry produced by Google ML Kit is described above.</p>
 
 <h2>Technical logs</h2>
-<p>Like any online service, our backend provider and the other providers listed below automatically record technical information when the app connects to them — such as the IP address of the connection, the time of the request, the address requested and whether it succeeded. These logs are used to operate, secure and troubleshoot the service. They are kept for the period set by each provider's own log retention and are not used to build a profile of you.</p>
+<p>Like any online service, our server provider and the other providers listed below automatically record technical information when the app connects to them, such as the IP address, the time, the address requested and the result. These logs are used to run the service, protect it and fix problems, and are not used to build a profile of you. Our code writes only error messages to logs, never the content of your requests. <span class="todo">[TO VERIFY: fields and retention of Supabase logs on the production plan.]</span></p>
 
 <h2>App updates</h2>
-<p>Celly uses <strong>Shorebird</strong> to deliver small corrections to the app without a full store update. When the app starts, it may ask Shorebird's servers whether a correction is available for the installed version. That request contains technical information — such as the app version, the device platform and processor type, and a random identifier generated by the update component — and, like any connection, your IP address. It does <strong>not</strong> contain your Celly account ID, your profile or your diary.</p>
+<p><span class="todo">[TO VERIFY: the project contains the Shorebird configuration; confirm whether the published version is distributed with Shorebird. If not, remove this section and the table row.]</span></p>
+<p>Celly uses <strong>Shorebird</strong> to deliver small fixes to the app without a full store update. At start-up, the app may ask Shorebird's servers whether a fix is available. This request contains technical information, such as the app version, the platform, the processor type and a random identifier of the update component, and your IP address. It does <strong>not</strong> contain your account ID or your answers.</p>
 
 <h2>Notifications</h2>
-<p>Reminders are scheduled and delivered <strong>locally by your device</strong>. Celly does not currently use a remote push notification service for these reminders, which means no message content travels through a push server for them. You can turn notifications off in your device settings.</p>
+<p>Celly uses only <strong>local</strong> notifications, scheduled on the phone (the reminder before a subscription renews). We do not use push notifications sent from a server. You can turn notifications off in the device settings.</p>
 
 <h2>Artificial intelligence</h2>
-<p>Celly uses an external AI provider, <strong>OpenAI</strong>, only for the product analysis described above, and only with product details. Your profile, skin information, diary, photographs and answers are <strong>not</strong> sent to OpenAI or to any other external generative-AI provider.</p>
-<p>Celly's personalised AI compatibility feature, which would use your profile, is <strong>disabled</strong> and is not active in the published app. If that ever changes, this policy will be updated before the feature is switched on.</p>
+<p>Celly does <strong>not</strong> use generative artificial intelligence services to process your data or product data. The score is computed by fixed rules on the public sources listed in the app.</p>
 
 <h2>Who else is involved</h2>
 <div class="scroll">
 <table>
 <tr><th>Service</th><th>Role</th><th>What it receives</th></tr>
-<tr><td>Supabase</td><td>Our backend: database, authentication, server functions and storage</td><td>Your account ID, sign-in email, profile, diary, cycles, product events, coarse coordinates for weather requests, and technical logs</td></tr>
-<tr><td>RevenueCat</td><td>Subscription, trial and entitlement status; purchases on Android</td><td>Your account ID, purchase status and technical store information</td></tr>
-<tr><td>Apple</td><td>App distribution, billing, sign-in, system geocoding</td><td>Payment details (never shared with us), sign-in tokens, location for geocoding</td></tr>
-<tr><td>Google</td><td>Android distribution and billing through Google Play; on-device face detection and text recognition (ML Kit); optional Google sign-in</td><td>Payment details (never shared with us); component diagnostics not linked to you; for sign-in, your email address and basic Google profile details</td></tr>
-<tr><td>OpenAI</td><td>Generating general product descriptions, requested by Celly's backend</td><td>Product details only (barcode and composition), with no account identifier or personal information</td></tr>
-<tr><td>Open Food Facts</td><td>Public food and product database</td><td>A scanned barcode, with no account identifier</td></tr>
-<tr><td>MET Norway (Norwegian Meteorological Institute)</td><td>Weather and environmental forecast data, requested by Celly's backend</td><td>Coordinates rounded to two decimal places, with no account identifier</td></tr>
-<tr><td>Shorebird</td><td>Delivery of app corrections</td><td>App version and device platform information, a random update identifier and your IP address; no account identifier</td></tr>
+<tr><td>Supabase</td><td>Our server: authentication, server functions, catalogue and product photo storage</td><td>Your account ID, your sign-in email if you link Apple or Google, the requests described above (used only to answer) and technical logs</td></tr>
+<tr><td>RevenueCat</td><td>Status of subscriptions, free trials and entitlements</td><td>Your account ID, purchase status and technical store information</td></tr>
+<tr><td>Apple</td><td>App distribution, payments, optional sign-in</td><td>Payment data (never shared with us), sign-in tokens</td></tr>
+<tr><td>Google</td><td>On-device reading of codes and text (ML Kit); optional sign-in with Google</td><td>Diagnostic data of the components, not linked to you; for sign-in, your email and basic Google profile data</td></tr>
+<tr><td>Open Beauty Facts</td><td>Collaborative database of cosmetic products, queried by our server</td><td>A barcode, without any account identifier; the phone's IP address when it downloads a photo</td></tr>
+<tr><td>Shorebird <span class="todo">[TO VERIFY]</span></td><td>Delivery of app fixes</td><td>App version and platform, a random update identifier and your IP address; no account identifier</td></tr>
 </table>
 </div>
-<p>These providers operate their own infrastructure, which may be located outside Italy or the European Economic Area — for example in the United States. Where information is transferred outside the EEA, it is done on the basis of the safeguards those providers make available, such as the European Commission's standard contractual clauses or an adequacy decision.</p>
+<p>These providers run their own infrastructure, which may be located outside Italy or the European Economic Area, for example in the United States. When information is transferred outside the EEA, this happens on the basis of the safeguards those providers offer, such as the European Commission's standard contractual clauses or an adequacy decision. <span class="todo">[TO VERIFY: region of the production Supabase project.]</span></p>
 
-<h2>Why we are allowed to process your information</h2>
+<h2>Legal bases</h2>
 <p>Where the GDPR applies, we rely on the following:</p>
 <ul>
-<li><strong>Performance of a contract</strong> (Article 6(1)(b)) — creating and maintaining your account, storing your profile, diary and cycles, delivering the features you asked for, and unlocking a subscription you bought.</li>
-<li><strong>Legitimate interests</strong> (Article 6(1)(f)) — keeping the service working and secure, delivering app corrections, keeping technical logs, and understanding in aggregate how features are used so we can improve them. You can object to this at any time using the contact address above.</li>
-<li><strong>Your own decision to provide it</strong> — the cosmetic skin profile described above exists only because you chose to enter it, and we use it solely to operate the features you are using. If you would prefer us not to hold it, delete your account and it is removed.</li>
+<li><strong>Performance of a contract</strong> (Article 6(1)(b)): creating and keeping your account, providing the features you ask for (scanning, score, alternatives, recalls) and unlocking a subscription you bought.</li>
+<li><strong>Legitimate interest</strong> (Article 6(1)(f)): keeping the service working and secure, delivering app fixes and keeping technical logs. You can object at any time by writing to the contact address above.</li>
+<li><strong>Your choice to provide information</strong>: the answers about your profile are given by you, stay on the phone and can be deleted whenever you like.</li>
 </ul>
-<p>Celly does not collect special-category data as defined by Article 9 of the GDPR, and therefore does not ask for the separate explicit consent that such data would require. If that ever changes, this policy will be updated and consent will be requested before any such information is collected.</p>
+<p><span class="todo">[TO DECIDE: the initial questions may include allergies and skin reactions. They stay on the phone; the server receives only ingredient groups without an identifier. Assess with Eftel whether explicit consent (GDPR Article 9) is needed.]</span></p>
 
-<h2>How long we keep it</h2>
-<p>We keep your information for as long as your Celly account exists. When you delete your account, the associated data is removed from our backend as part of that process. We do not apply a fixed retention period beyond that, and we are not stating one here that we have not implemented.</p>
-<p>Product descriptions generated for a product are not personal data and are kept so they can be reused. Providers listed above keep their own records under their own retention rules — for example, Apple and Google retain transaction records for their own accounting and legal obligations, independently of us, and RevenueCat keeps the purchase history linked to your former account ID until we ask it to delete it.</p>
+<h2>How long we keep data</h2>
+<ul>
+<li>Data on the phone: until you delete it or delete the app.</li>
+<li>Account on the server: until you delete it.</li>
+<li>Content of scan and search requests: not kept.</li>
+<li>Product scores and product data: kept in the catalogue; they are not personal data.</li>
+<li>Technical logs and provider data: according to each provider's retention rules. Apple keeps transaction data for its own obligations, and RevenueCat keeps the purchase history linked to your former account ID until we ask it to delete it.</li>
+</ul>
 
 <h2>Deleting your account</h2>
 <p>In the app: <strong>Profile → Delete account</strong>.</p>
-<p>After you confirm, the request is sent to our backend, which deletes your profile, diary entries, regeneration cycles, product events and the other records held against your account, and then deletes the account itself, including the sign-in email linked to it. Only once the server confirms the deletion does the app clear the copy held on your device. If the server cannot complete the deletion, nothing is removed and the app tells you so, so you can try again.</p>
-<p>Deleting your account in the app does not automatically remove the purchase record RevenueCat holds for your former account ID. If you want that removed too, write to <a href="mailto:cellyskinfood@gmail.com">cellyskinfood@gmail.com</a> and we will ask RevenueCat to delete it.</p>
+<p>After you confirm, the request goes to our server, which deletes the data linked to your account and then the account itself, including the sign-in email. Only when the server confirms the deletion does the app erase your profile, answers, history and saved products from the phone. If the server cannot complete the deletion, nothing is removed and the app tells you, so you can try again. <span class="todo">[TO FIX in the app before publication: today the list of confirmed product types and two technical settings with the identifier used for purchases remain on the phone.]</span></p>
+<p>Deleting the account does not remove the purchase history RevenueCat keeps for your former account ID. If you want that removed too, write to <a href="mailto:cellyskinfood@gmail.com">cellyskinfood@gmail.com</a> and we will ask RevenueCat to delete it.</p>
 <div class="note">
-<p><strong>Deleting your Celly account does not cancel your subscription.</strong> The store charges you, and only the store can stop it. On iPhone, cancel in <em>Settings → your name → Subscriptions</em> or through the App Store. On Android, cancel in the Google Play Store under <em>Payments &amp; subscriptions → Subscriptions</em>. If you delete your Celly account without cancelling, the store will keep billing you.</p>
+<p><strong>Deleting your Celly account does not cancel your subscription.</strong> Apple charges you, and only Apple can stop the charges. On iPhone, cancel the subscription in <em>Settings → your name → Subscriptions</em>. If you delete the account without cancelling the subscription, Apple will keep charging you.</p>
 </div>
 
-<h2>Resetting the app is not the same thing</h2>
-<p>Celly also offers <strong>Reset App</strong>. That clears Celly on the phone in front of you — your local skin history, scans and answers — and nothing else. Your Celly account and the data saved to it stay exactly where they are, and signing in again brings them back. Use <strong>Delete account</strong> if you want the account and its data gone.</p>
+<h2>Deleting only the data on your phone</h2>
+<p>Celly also offers <strong>Profile → Delete my data</strong>. It erases from the phone in your hand your name, answers, history and saved products, and the app starts again from the beginning. Your account is not deleted: use <strong>Delete account</strong> for that. Deleting the app also erases the data kept on the phone.</p>
 
 <h2>Your rights</h2>
 <p>Where the GDPR applies, you have the right to:</p>
@@ -225,19 +209,19 @@ Italy<br>
 <li>access the personal data we hold about you</li>
 <li>have inaccurate data corrected</li>
 <li>have your data erased</li>
-<li>restrict how we process it</li>
-<li>receive your data in a portable, machine-readable form</li>
-<li>object to processing based on our legitimate interests</li>
-<li>withdraw any consent you have given, without affecting what happened before you withdrew it</li>
+<li>restrict processing</li>
+<li>receive your data in a portable, machine-readable format</li>
+<li>object to processing based on our legitimate interest</li>
+<li>withdraw any consent you gave, without affecting the lawfulness of processing before the withdrawal</li>
 </ul>
-<p>To exercise any of these, write to <a href="mailto:cellyskinfood@gmail.com">cellyskinfood@gmail.com</a>. We may need to verify that the request comes from you. Erasure is also available directly in the app, as described above.</p>
-<p>If you believe we have handled your data improperly you can lodge a complaint with your national supervisory authority. In Italy this is the <em>Garante per la protezione dei dati personali</em>.</p>
+<p>To exercise any of these rights, write to <a href="mailto:cellyskinfood@gmail.com">cellyskinfood@gmail.com</a>. We may need to verify that the request comes from you. Deletion is also available directly in the app, as described above.</p>
+<p>If you believe we have handled your data improperly, you can lodge a complaint with the supervisory authority of your country. In Italy this is the <em>Garante per la protezione dei dati personali</em>.</p>
 
 <h2>Children</h2>
-<p>Celly is not directed at children under 13, and we do not knowingly collect information from them. If you believe a child has provided us with personal data, write to us and we will delete it.</p>
+<p>Celly is not directed at children under 13 and we do not knowingly collect information about them. If you believe a child has given us personal data, write to us and we will delete it. <span class="todo">[TO DECIDE: the 2.0 draft proposed 14.]</span></p>
 
 <h2>Changes to this policy</h2>
-<p>If this policy changes, the new version is published at this address and the date at the top is updated. Where a change materially affects how your information is used, we will say so in the app.</p>
+<p>If this policy changes, the new version is published at this address and the date at the top is updated. If a change materially affects how your information is used, we will tell you in the app.</p>
 
 <p>The rules for using Celly, including subscriptions, are in the <a href="../terms/">Terms of Use</a>. This policy is also available in <a href="it/" hreflang="it" lang="it">Italian</a>. Both versions describe the same practices.</p>
 
