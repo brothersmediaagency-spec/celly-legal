@@ -84,14 +84,14 @@ Italia<br>
 <h2>Il tuo account Celly</h2>
 <ul>
 <li>Quando apri Celly per la prima volta, l'app crea automaticamente un <strong>account anonimo</strong> presso il nostro fornitore di server, Supabase. Questo account non ha nome, email o password: è solo un identificativo tecnico casuale (l'ID utente, o UID) che permette all'app di funzionare in modo sicuro.</li>
-<li>Puoi facoltativamente <strong>accedere con Apple o con Google</strong>, collegando quello stesso account a un'identità permanente per ritrovarlo su un altro dispositivo. <span class="todo">[DA VERIFICARE: oggi l'accesso con Apple e Google esiste solo nella versione di produzione del codice; confermare se resta nella versione pubblicata.]</span></li>
+<li>Puoi facoltativamente <strong>accedere con Apple o con Google</strong>, collegando quello stesso account a un'identità permanente per ritrovarlo su un altro dispositivo.</li>
 <li><strong>Non riceviamo né conserviamo mai la tua password Apple o Google.</strong> È il fornitore a verificare la tua identità e a dare all'app un token di accesso.</li>
 <li>Se accedi con Apple, Celly chiede solo l'<strong>indirizzo email</strong>, e puoi scegliere l'indirizzo di inoltro privato di Apple. Se accedi con Google, all'app arriva anche il nome visualizzato dell'account Google: l'app non lo salva, ma il nostro fornitore di autenticazione può registrare i dati essenziali del profilo che Google include nel token, come il nome e il link all'immagine del profilo. L'email e i dati di accesso restano solo nel sistema di autenticazione di Supabase, collegati al tuo account. L'app mostra l'email solo nel tuo Profilo.</li>
 <li>Puoi uscire dall'account dal Profilo. Uscire non elimina l'account e non cancella i dati sul telefono.</li>
 </ul>
 
 <h2>Le informazioni che restano sul tuo telefono</h2>
-<p>Durante le domande iniziali, e quando vuoi dal Profilo, puoi indicare: un nome (facoltativo, serve solo per salutarti nell'app), il tuo tipo di pelle e di capelli, come reagisce la tua pelle, eventuali allergie, le categorie di prodotti che ti interessano e gli ingredienti che vuoi evitare o tenere d'occhio. Ogni risposta è facoltativa.</p>
+<p>Durante le domande iniziali, e quando vuoi dal Profilo, puoi indicare: un nome (facoltativo, serve solo per salutarti nell'app), il tuo tipo di pelle e di capelli, come reagisce la tua pelle, eventuali allergie, le categorie di prodotti che ti interessano e gli ingredienti che vuoi evitare o tenere d'occhio. Il nome è facoltativo; nelle altre domande puoi sempre scegliere risposte come "Non lo so", "No" o "Nessuna preferenza".</p>
 <p>Queste informazioni, la <strong>cronologia delle scansioni</strong> (fino a 200 prodotti, con nome, marca, foto e voto), i <strong>prodotti salvati</strong> e il tipo di prodotto che hai confermato per un codice a barre sono conservati <strong>solo sul tuo telefono</strong>, nell'area privata dell'app. Non li conserviamo sui nostri server. Sul telefono l'app tiene anche una copia della pagina Home e delle foto dei prodotti già viste (al massimo 30 giorni), con soli dati pubblici del catalogo, per aprirsi più in fretta.</p>
 
 <h2>Che cosa inviamo al server quando cerchi o scansioni un prodotto</h2>
@@ -102,23 +102,22 @@ Italia<br>
 <li>per personalizzare il risultato, <strong>solo se le hai indicate</strong>: gli ingredienti che vuoi evitare, la preferenza per prodotti senza profumo, alcune indicazioni sintetiche su pelle, cuoio capelluto e capelli (ad esempio "pelle sensibile" o "capelli secchi") e il tipo di prodotto;</li>
 <li>per mostrarti le alternative con voto più alto: il codice a barre del prodotto che stai guardando e, se le hai indicate, le preferenze descritte sopra.</li>
 </ul>
-<p>Il tuo nome non viene mai inviato con queste richieste. Il server usa questi dati <strong>solo per calcolare la risposta</strong>: non li collega al tuo account, non li salva in un database e il nostro codice non li scrive nei log. <span class="todo">[DA VERIFICARE: quando l'account è attivo, la scheda prodotto e la valutazione di un elenco di ingredienti viaggiano con il token del tuo account, che contiene l'identificativo; il server non lo legge e non lo salva. Confermare in produzione se catalogo e account sono sullo stesso server.]</span></p>
+<p>Il tuo nome non viene mai inviato con queste richieste. La scheda del prodotto e la valutazione di un elenco di ingredienti possono viaggiare con il token di accesso del tuo account, che serve solo a verificare che la richiesta arrivi dall'app: il server non legge l'identificativo che contiene e non lo salva. Il server usa questi dati <strong>solo per calcolare la risposta</strong>: non li collega al tuo account, non li salva in un database e il nostro codice non li scrive nei log.</p>
 <p><strong>Il voto dei prodotti viene salvato.</strong> Quando scansioni un prodotto per la prima volta, il server calcola il suo voto e lo salva nel catalogo insieme al codice a barre e all'elenco degli ingredienti del prodotto, così chiunque lo scansioni dopo vede lo stesso voto. Sono dati del prodotto, non dati su di te: non contengono nulla che ti identifichi. Gli elenchi di ingredienti che fotografi o scrivi tu non vengono salvati.</p>
 <p>Se un prodotto non è ancora nel nostro catalogo, il server può cercarlo su Open Beauty Facts inviando <strong>solo il codice a barre</strong>. I prodotti trovati entrano nel nostro catalogo. Teniamo anche un elenco dei codici a barre cercati e non trovati, senza nessun dato che ti identifichi, per non ripetere la ricerca.</p>
 
 <h2>Le domande iniziali e il confronto con le tue risposte</h2>
-<p><span class="todo">[DA VERIFICARE: questa parte vale solo se il nuovo questionario iniziale è nella versione pubblicata; oggi esiste solo nella versione di prova.]</span></p>
 <p>Alla fine delle domande iniziali, e poi quando apri la scheda di un prodotto, l'app chiede al server quanti e quali prodotti contengono ingredienti che possono non andare bene a te. Per questo invia <strong>solo</strong>: i gruppi di ingredienti ricavati dalle tue risposte (ad esempio "profumo" o "lanolina"), le categorie di prodotti, i nomi degli ingredienti che hai cercato e scelto tu (al massimo 20) e, per la scheda, il codice a barre e i nomi degli ingredienti del prodotto. Non inviamo il tuo nome, il tuo identificativo né le risposte così come le hai date. Dai gruppi si può comunque capire in parte che cosa hai risposto (ad esempio che hai indicato un'allergia alla lanolina). Il server usa questi dati solo per rispondere e non li salva.</p>
 
 <h2>Fotocamera e galleria</h2>
 <ul>
 <li>La fotocamera serve a leggere i <strong>codici a barre</strong> e a fotografare l'<strong>elenco degli ingredienti</strong>. Puoi anche scegliere una foto dell'etichetta dalla galleria.</li>
-<li>La lettura del testo avviene <strong>sul telefono</strong>, con Google ML Kit integrato nell'app. La foto dell'etichetta viene cancellata dopo la lettura e <strong>non viene mai caricata</strong> sui nostri server.</li>
+<li>La lettura dei codici e del testo avviene <strong>sul telefono</strong>; per il testo l'app usa Google ML Kit, integrato nell'app. La foto dell'etichetta viene cancellata dopo la lettura e <strong>non viene mai caricata</strong> sui nostri server.</li>
 <li>Celly non fotografa e non analizza il viso.</li>
 </ul>
 
 <h2>Dati diagnostici inviati da Google ML Kit</h2>
-<p>I componenti di Google ML Kit che leggono i codici e il testo sul telefono, insieme alla libreria GoogleDataTransport su cui si basano, possono inviare a <strong>Google informazioni diagnostiche, sulle prestazioni e sull'utilizzo</strong> relative al funzionamento di tali componenti. Secondo quanto dichiarato da Google, queste informazioni non sono collegate alla tua identità e non sono usate per il tracciamento. Non contengono le tue foto né le tue risposte.</p>
+<p>I componenti di Google ML Kit che leggono il testo sul telefono, insieme alla libreria GoogleDataTransport su cui si basano, possono inviare a <strong>Google informazioni diagnostiche, sulle prestazioni e sull'utilizzo</strong> relative al funzionamento di tali componenti. Secondo quanto dichiarato da Google, queste informazioni non sono collegate alla tua identità e non sono usate per il tracciamento. Non contengono le tue foto né le tue risposte.</p>
 
 <h2>Foto dei prodotti e collegamenti esterni</h2>
 <p>Per mostrarti le foto dei prodotti, il telefono le scarica dal nostro archivio (Supabase) o dall'archivio di Open Beauty Facts: come per ogni pagina web, quei server vedono l'indirizzo IP del tuo dispositivo.</p>
@@ -131,7 +130,7 @@ Italia<br>
 <ul>
 <li>Celly Premium è venduto tramite l'<strong>App Store di Apple</strong>, che gestisce il pagamento. <strong>Non vediamo mai la tua carta di pagamento, le tue coordinate bancarie né il tuo indirizzo di fatturazione.</strong></li>
 <li>Usiamo <strong>RevenueCat</strong> per sapere se il tuo abbonamento o la tua prova gratuita sono attivi, rinnovati, annullati o rimborsati, così l'app può sbloccare le funzioni corrette.</li>
-<li>L'identificativo che RevenueCat conserva per te è il tuo <strong>UID di Supabase</strong>, mai l'email o il nome, insieme allo stato dei tuoi acquisti, della prova e dei diritti di accesso e alle informazioni tecniche dello store necessarie per verificare gli acquisti.</li>
+<li>L'identificativo che RevenueCat conserva per te è il tuo <strong>UID di Supabase</strong>, mai l'email o il nome (all'avvio, finché l'app non gli comunica il tuo UID, RevenueCat usa un proprio identificativo casuale), insieme allo stato dei tuoi acquisti, della prova e dei diritti di accesso e alle informazioni tecniche dello store necessarie per verificare gli acquisti.</li>
 <li>Dopo un acquisto l'app può programmare sul telefono un <strong>promemoria locale</strong> prima del rinnovo e per questo ti chiede il permesso per le notifiche.</li>
 <li><strong>Eliminare il tuo account Celly non annulla il tuo abbonamento.</strong> Vedi <em>Eliminare il tuo account</em>.</li>
 </ul>
@@ -148,10 +147,10 @@ Italia<br>
 <p>La telemetria diagnostica prodotta da Google ML Kit è descritta sopra.</p>
 
 <h2>Log tecnici</h2>
-<p>Come qualsiasi servizio online, il nostro fornitore di server e gli altri fornitori elencati più sotto registrano automaticamente informazioni tecniche quando l'app si collega a loro, come l'indirizzo IP, l'orario, l'indirizzo richiesto e l'esito. Questi log servono a far funzionare il servizio, a proteggerlo e a risolvere i problemi, e non sono usati per costruire un tuo profilo. Il nostro codice scrive nei log solo messaggi di errore, mai il contenuto delle tue richieste. <span class="todo">[DA VERIFICARE: campi e durata di conservazione dei log di Supabase per il piano di produzione.]</span></p>
+<p>Come qualsiasi servizio online, il nostro fornitore di server e gli altri fornitori elencati più sotto registrano automaticamente informazioni tecniche quando l'app si collega a loro, come l'indirizzo IP, l'orario, l'indirizzo richiesto e l'esito. Questi log servono a far funzionare il servizio, a proteggerlo e a risolvere i problemi, e non sono usati per costruire un tuo profilo. Il nostro codice scrive nei log solo messaggi di errore, mai il contenuto delle tue richieste.</p>
 
 <h2>Aggiornamenti dell'app</h2>
-<p><span class="todo">[DA VERIFICARE: il progetto contiene la configurazione di Shorebird; confermare se la versione pubblicata viene distribuita con Shorebird. Se no, togliere questa sezione e la riga nella tabella.]</span></p>
+<p><span class="todo">[DA DECIDERE (Eftel): tenere questa sezione, la riga Shorebird nella tabella e la citazione nei Termini solo se la build pubblicata viene fatta con Shorebird; altrimenti toglierle.]</span></p>
 <p>Celly usa <strong>Shorebird</strong> per distribuire piccole correzioni all'app senza un aggiornamento completo dallo store. All'avvio, l'app può chiedere ai server di Shorebird se è disponibile una correzione. Questa richiesta contiene informazioni tecniche, come la versione dell'app, la piattaforma, il tipo di processore e un identificativo casuale del componente di aggiornamento, e il tuo indirizzo IP. <strong>Non</strong> contiene il tuo ID account né le tue risposte.</p>
 
 <h2>Notifiche</h2>
@@ -167,21 +166,20 @@ Italia<br>
 <tr><td>Supabase</td><td>Il nostro server: autenticazione, funzioni server, catalogo e archivio delle foto dei prodotti</td><td>Il tuo ID account, l'email di accesso se colleghi Apple o Google, le richieste descritte sopra (usate solo per rispondere) e i log tecnici</td></tr>
 <tr><td>RevenueCat</td><td>Stato di abbonamenti, prove gratuite e diritti di accesso</td><td>Il tuo ID account, lo stato degli acquisti e le informazioni tecniche dello store</td></tr>
 <tr><td>Apple</td><td>Distribuzione dell'app, pagamenti, accesso facoltativo</td><td>Dati di pagamento (mai condivisi con noi), token di accesso</td></tr>
-<tr><td>Google</td><td>Lettura di codici e testo sul telefono (ML Kit); accesso facoltativo con Google</td><td>Dati diagnostici dei componenti, non collegati a te; per l'accesso, la tua email e i dati essenziali del profilo Google</td></tr>
+<tr><td>Google</td><td>Lettura del testo delle etichette sul telefono (ML Kit); accesso facoltativo con Google</td><td>Dati diagnostici dei componenti, non collegati a te; per l'accesso, la tua email e i dati essenziali del profilo Google</td></tr>
 <tr><td>Open Beauty Facts</td><td>Database collaborativo di prodotti cosmetici, interrogato dal nostro server</td><td>Un codice a barre, senza alcun identificativo dell'account; l'indirizzo IP del telefono quando scarica una foto</td></tr>
-<tr><td>Shorebird <span class="todo">[DA VERIFICARE]</span></td><td>Distribuzione delle correzioni dell'app</td><td>Versione dell'app e piattaforma, un identificativo di aggiornamento casuale e il tuo indirizzo IP; nessun identificativo dell'account</td></tr>
+<tr><td>Shorebird <span class="todo">[DA DECIDERE]</span></td><td>Distribuzione delle correzioni dell'app</td><td>Versione dell'app e piattaforma, un identificativo di aggiornamento casuale e il tuo indirizzo IP; nessun identificativo dell'account</td></tr>
 </table>
 </div>
-<p>Questi fornitori gestiscono infrastrutture proprie, che possono trovarsi al di fuori dell'Italia o dello Spazio economico europeo, per esempio negli Stati Uniti. Quando le informazioni vengono trasferite al di fuori del SEE, ciò avviene sulla base delle garanzie messe a disposizione da tali fornitori, come le clausole contrattuali tipo della Commissione europea o una decisione di adeguatezza. <span class="todo">[DA VERIFICARE: regione del progetto Supabase di produzione.]</span></p>
+<p>Questi fornitori gestiscono infrastrutture proprie, che possono trovarsi al di fuori dell'Italia o dello Spazio economico europeo, per esempio negli Stati Uniti. Quando le informazioni vengono trasferite al di fuori del SEE, ciò avviene sulla base delle garanzie messe a disposizione da tali fornitori, come le clausole contrattuali tipo della Commissione europea o una decisione di adeguatezza.</p>
 
 <h2>Su quali basi trattiamo le tue informazioni</h2>
 <p>Quando si applica il GDPR, ci basiamo su quanto segue:</p>
 <ul>
 <li><strong>Esecuzione di un contratto</strong> (articolo 6, paragrafo 1, lettera b): creare e mantenere il tuo account, fornire le funzioni che chiedi (scansione, voto, alternative, richiami) e sbloccare un abbonamento che hai acquistato.</li>
 <li><strong>Legittimo interesse</strong> (articolo 6, paragrafo 1, lettera f): mantenere il servizio funzionante e sicuro, distribuire le correzioni dell'app e conservare i log tecnici. Puoi opporti in qualsiasi momento scrivendo all'indirizzo di contatto indicato sopra.</li>
-<li><strong>La tua scelta di fornire le informazioni</strong>: le risposte sul tuo profilo le fornisci tu, restano sul telefono e le puoi cancellare quando vuoi.</li>
+<li><strong>La tua scelta di fornire le informazioni</strong>: le risposte sul tuo profilo le fornisci tu, restano sul telefono e le puoi cancellare quando vuoi. Le risposte su allergie e reazioni della pelle possono riguardare la tua salute: per questo restano solo sul telefono, noi non le riceviamo e non le conserviamo, e al server arrivano soltanto gruppi di ingredienti senza nessun identificativo, usati per rispondere e non salvati.</li>
 </ul>
-<p><span class="todo">[DA DECIDERE: le domande iniziali possono includere allergie e reazioni della pelle. Restano sul telefono; al server arrivano solo gruppi di ingredienti senza identificativo. Valutare con Eftel se serve un consenso esplicito (articolo 9 del GDPR).]</span></p>
 
 <h2>Per quanto tempo conserviamo i dati</h2>
 <ul>
@@ -194,14 +192,14 @@ Italia<br>
 
 <h2>Eliminare il tuo account</h2>
 <p>Nell'app: <strong>Profilo → Elimina account</strong>.</p>
-<p>Dopo la tua conferma, la richiesta viene inviata al nostro server, che elimina i dati collegati al tuo account e poi l'account stesso, compresa l'email di accesso. Solo quando il server conferma l'eliminazione l'app cancella dal telefono il tuo profilo, le risposte, la cronologia e i prodotti salvati. Se il server non riesce a completare l'eliminazione, non viene rimosso nulla e l'app te lo comunica, così puoi riprovare. <span class="todo">[DA SISTEMARE nell'app prima della pubblicazione: oggi restano sul telefono l'elenco dei tipi di prodotto confermati e due impostazioni tecniche con l'identificativo usato per gli acquisti.]</span></p>
+<p>Dopo la tua conferma, la richiesta viene inviata al nostro server, che elimina i dati collegati al tuo account e poi l'account stesso, compresa l'email di accesso. Solo quando il server conferma l'eliminazione l'app cancella dal telefono il tuo profilo, le risposte, la cronologia e i prodotti salvati. Se il server non riesce a completare l'eliminazione, non viene rimosso nulla e l'app te lo comunica, così puoi riprovare. Sul telefono restano solo alcune impostazioni tecniche dell'app, senza le tue risposte né la tua cronologia: ad esempio i tipi di prodotto che hai confermato per un codice a barre, l'identificativo tecnico usato per gli acquisti e lo stato dell'abbonamento. Si cancellano eliminando l'app.</p>
 <p>L'eliminazione dell'account non rimuove lo storico degli acquisti che RevenueCat conserva per il tuo precedente ID account. Se vuoi che venga rimosso anche quello, scrivi a <a href="mailto:cellyskinfood@gmail.com">cellyskinfood@gmail.com</a> e chiederemo a RevenueCat di eliminarlo.</p>
 <div class="note">
 <p><strong>Eliminare il tuo account Celly non annulla il tuo abbonamento.</strong> È Apple ad addebitarti il costo, e solo Apple può interrompere gli addebiti. Su iPhone, annulla l'abbonamento da <em>Impostazioni → il tuo nome → Abbonamenti</em>. Se elimini l'account senza annullare l'abbonamento, Apple continuerà ad addebitarti il costo.</p>
 </div>
 
 <h2>Eliminare solo i dati sul telefono</h2>
-<p>Celly offre anche <strong>Profilo → Elimina i miei dati</strong>. Questa funzione cancella dal telefono che hai in mano il nome, le risposte, la cronologia e i prodotti salvati, e l'app riparte dall'inizio. Il tuo account non viene eliminato: usa <strong>Elimina account</strong> per questo. Anche eliminare l'app cancella i dati conservati sul telefono.</p>
+<p>Celly offre anche <strong>Profilo → Elimina i miei dati</strong>. Questa funzione cancella dal telefono che hai in mano il nome, le risposte, la cronologia e i prodotti salvati, e l'app riparte dall'inizio. Restano le stesse impostazioni tecniche indicate sopra. Il tuo account non viene eliminato: usa <strong>Elimina account</strong> per questo. Anche eliminare l'app cancella i dati conservati sul telefono.</p>
 
 <h2>I tuoi diritti</h2>
 <p>Quando si applica il GDPR, hai il diritto di:</p>
@@ -218,7 +216,7 @@ Italia<br>
 <p>Se ritieni che abbiamo trattato i tuoi dati in modo non corretto, puoi presentare un reclamo all'autorità di controllo del tuo Paese. In Italia si tratta del <em>Garante per la protezione dei dati personali</em>.</p>
 
 <h2>Minori</h2>
-<p>Celly non è rivolta a bambini di età inferiore a 13 anni e non raccogliamo consapevolmente informazioni che li riguardano. Se ritieni che un bambino ci abbia fornito dati personali, scrivici e li elimineremo. <span class="todo">[DA DECIDERE: la bozza 2.0 proponeva 14 anni.]</span></p>
+<p>Celly non è rivolta a bambini di età inferiore a 13 anni e non raccogliamo consapevolmente informazioni che li riguardano. Se ritieni che un bambino ci abbia fornito dati personali, scrivici e li elimineremo. <span class="todo">[DA DECIDERE (Eftel): età minima 13 o 14 anni; consigliato 14.]</span></p>
 
 <h2>Modifiche a questa informativa</h2>
 <p>Se questa informativa cambia, la nuova versione viene pubblicata a questo indirizzo e la data in alto viene aggiornata. Se una modifica incide in modo sostanziale su come vengono usate le tue informazioni, lo comunicheremo nell'app.</p>
