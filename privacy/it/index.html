@@ -92,7 +92,7 @@ Italia<br>
 
 <h2>Le informazioni che restano sul tuo telefono</h2>
 <p>Durante le domande iniziali, e quando vuoi dal Profilo, puoi indicare: un nome (facoltativo, serve solo per salutarti nell'app), il tuo tipo di pelle e di capelli, come reagisce la tua pelle, eventuali allergie, le categorie di prodotti che ti interessano e gli ingredienti che vuoi evitare o tenere d'occhio. Il nome è facoltativo; nelle altre domande puoi sempre scegliere risposte come "Non lo so", "No" o "Nessuna preferenza".</p>
-<p>Queste informazioni, la <strong>cronologia delle scansioni</strong> (fino a 200 prodotti, con nome, marca, foto e voto), i <strong>prodotti salvati</strong> e il tipo di prodotto che hai confermato per un codice a barre sono conservati <strong>solo sul tuo telefono</strong>, nell'area privata dell'app. Non li conserviamo sui nostri server. Sul telefono l'app tiene anche una copia della pagina Home e delle foto dei prodotti già viste (al massimo 30 giorni), con soli dati pubblici del catalogo, per aprirsi più in fretta.</p>
+<p>Queste informazioni, la <strong>cronologia delle scansioni</strong> (fino a 200 prodotti, con nome, marca, foto e voto), i <strong>prodotti salvati</strong> e il tipo di prodotto che hai confermato per un codice a barre sono conservati <strong>solo sul tuo telefono</strong>, nell'area privata dell'app. Non li conserviamo sui nostri server. Se hai attivato il backup del telefono (iCloud su iPhone, backup di Google su Android), possono essere inclusi nel backup del tuo account Apple o Google, come i dati delle altre app: noi non vi abbiamo accesso. Sul telefono l'app tiene anche una copia della pagina Home e delle foto dei prodotti già viste (al massimo 30 giorni), con soli dati pubblici del catalogo, per aprirsi più in fretta.</p>
 
 <h2>Che cosa inviamo al server quando cerchi o scansioni un prodotto</h2>
 <p>Per mostrarti un prodotto, l'app invia al server di Celly (su Supabase):</p>
@@ -112,12 +112,12 @@ Italia<br>
 <h2>Fotocamera e galleria</h2>
 <ul>
 <li>La fotocamera serve a leggere i <strong>codici a barre</strong> e a fotografare l'<strong>elenco degli ingredienti</strong>. Puoi anche scegliere una foto dell'etichetta dalla galleria.</li>
-<li>La lettura dei codici e del testo avviene <strong>sul telefono</strong>; per il testo l'app usa Google ML Kit, integrato nell'app. La foto dell'etichetta viene cancellata dopo la lettura e <strong>non viene mai caricata</strong> sui nostri server.</li>
+<li>La lettura dei codici e del testo avviene <strong>sul telefono</strong>; per il testo, e su Android anche per i codici a barre, l'app usa Google ML Kit, integrato nell'app. La foto dell'etichetta viene cancellata dopo la lettura e <strong>non viene mai caricata</strong> sui nostri server.</li>
 <li>Celly non fotografa e non analizza il viso.</li>
 </ul>
 
 <h2>Dati diagnostici inviati da Google ML Kit</h2>
-<p>I componenti di Google ML Kit che leggono il testo sul telefono, insieme alla libreria GoogleDataTransport su cui si basano, possono inviare a <strong>Google informazioni diagnostiche, sulle prestazioni e sull'utilizzo</strong> relative al funzionamento di tali componenti. Secondo quanto dichiarato da Google, queste informazioni non sono collegate alla tua identità e non sono usate per il tracciamento. Non contengono le tue foto né le tue risposte.</p>
+<p>I componenti di Google ML Kit che leggono sul telefono il testo (e, su Android, anche i codici a barre), insieme alla libreria GoogleDataTransport su cui si basano, possono inviare a <strong>Google informazioni diagnostiche, sulle prestazioni e sull'utilizzo</strong> relative al funzionamento di tali componenti. Secondo quanto dichiarato da Google, queste informazioni non sono collegate alla tua identità e non sono usate per il tracciamento. Non contengono le tue foto né le tue risposte.</p>
 
 <h2>Foto dei prodotti e collegamenti esterni</h2>
 <p>Per mostrarti le foto dei prodotti, il telefono le scarica dal nostro archivio (Supabase) o dall'archivio di Open Beauty Facts: come per ogni pagina web, quei server vedono l'indirizzo IP del tuo dispositivo.</p>
@@ -128,10 +128,9 @@ Italia<br>
 
 <h2>Abbonamenti</h2>
 <ul>
-<li>Celly Premium è venduto tramite l'<strong>App Store di Apple</strong>, che gestisce il pagamento. <strong>Non vediamo mai la tua carta di pagamento, le tue coordinate bancarie né il tuo indirizzo di fatturazione.</strong></li>
+<li>Celly Premium è venduto tramite l'<strong>App Store di Apple</strong> su iPhone e tramite <strong>Google Play</strong> su Android, che gestiscono il pagamento. <strong>Non vediamo mai la tua carta di pagamento, le tue coordinate bancarie né il tuo indirizzo di fatturazione.</strong></li>
 <li>Usiamo <strong>RevenueCat</strong> per sapere se il tuo abbonamento o la tua prova gratuita sono attivi, rinnovati, annullati o rimborsati, così l'app può sbloccare le funzioni corrette.</li>
 <li>L'identificativo che RevenueCat conserva per te è il tuo <strong>UID di Supabase</strong>, mai l'email o il nome (all'avvio, finché l'app non gli comunica il tuo UID, RevenueCat usa un proprio identificativo casuale), insieme allo stato dei tuoi acquisti, della prova e dei diritti di accesso e alle informazioni tecniche dello store necessarie per verificare gli acquisti.</li>
-<li>Dopo un acquisto l'app può programmare sul telefono un <strong>promemoria locale</strong> prima del rinnovo e per questo ti chiede il permesso per le notifiche.</li>
 <li><strong>Eliminare il tuo account Celly non annulla il tuo abbonamento.</strong> Vedi <em>Eliminare il tuo account</em>.</li>
 </ul>
 
@@ -150,7 +149,7 @@ Italia<br>
 <p>Come qualsiasi servizio online, il nostro fornitore di server e gli altri fornitori elencati più sotto registrano automaticamente informazioni tecniche quando l'app si collega a loro, come l'indirizzo IP, l'orario, l'indirizzo richiesto e l'esito. Questi log servono a far funzionare il servizio, a proteggerlo e a risolvere i problemi, e non sono usati per costruire un tuo profilo. Il nostro codice scrive nei log solo messaggi di errore, mai il contenuto delle tue richieste.</p>
 
 <h2>Notifiche</h2>
-<p>Celly usa solo notifiche <strong>locali</strong>, programmate sul telefono (il promemoria prima del rinnovo di un abbonamento). Non usiamo notifiche push inviate da un server. Puoi disattivare le notifiche dalle impostazioni del dispositivo.</p>
+<p>Celly non invia notifiche: né notifiche push da un server né promemoria programmati sul telefono. Nel Profilo vedi solo lo stato del permesso, che puoi cambiare dalle impostazioni del dispositivo.</p>
 
 <h2>Intelligenza artificiale</h2>
 <p>Celly <strong>non</strong> usa servizi di intelligenza artificiale generativa per elaborare i tuoi dati o i dati dei prodotti. Il voto è calcolato da regole fisse sulle fonti pubbliche indicate nell'app.</p>
@@ -161,8 +160,9 @@ Italia<br>
 <tr><th>Servizio</th><th>Ruolo</th><th>Che cosa riceve</th></tr>
 <tr><td>Supabase</td><td>Il nostro server: autenticazione, funzioni server, catalogo e archivio delle foto dei prodotti</td><td>Il tuo ID account, l'email di accesso se colleghi Apple o Google, le richieste descritte sopra (usate solo per rispondere) e i log tecnici</td></tr>
 <tr><td>RevenueCat</td><td>Stato di abbonamenti, prove gratuite e diritti di accesso</td><td>Il tuo ID account, lo stato degli acquisti e le informazioni tecniche dello store</td></tr>
-<tr><td>Apple</td><td>Distribuzione dell'app, pagamenti, accesso facoltativo</td><td>Dati di pagamento (mai condivisi con noi), token di accesso</td></tr>
-<tr><td>Google</td><td>Lettura del testo delle etichette sul telefono (ML Kit); accesso facoltativo con Google</td><td>Dati diagnostici dei componenti, non collegati a te; per l'accesso, la tua email e i dati essenziali del profilo Google</td></tr>
+<tr><td>Apple</td><td>Distribuzione dell'app su iPhone, pagamenti, accesso facoltativo</td><td>Dati di pagamento (mai condivisi con noi), token di accesso</td></tr>
+<tr><td>Google Play</td><td>Distribuzione dell'app su Android, pagamenti, richiesta di recensione</td><td>Dati di pagamento (mai condivisi con noi)</td></tr>
+<tr><td>Google</td><td>Lettura sul telefono del testo delle etichette e, su Android, dei codici a barre (ML Kit); accesso facoltativo con Google</td><td>Dati diagnostici dei componenti, non collegati a te; per l'accesso, la tua email e i dati essenziali del profilo Google</td></tr>
 <tr><td>Open Beauty Facts</td><td>Database collaborativo di prodotti cosmetici, interrogato dal nostro server</td><td>Un codice a barre, senza alcun identificativo dell'account; l'indirizzo IP del telefono quando scarica una foto</td></tr>
 </table>
 </div>
@@ -182,7 +182,7 @@ Italia<br>
 <li>Account sul server: finché non lo elimini.</li>
 <li>Contenuto delle richieste di scansione e ricerca: non conservato.</li>
 <li>Voti e dati dei prodotti: conservati nel catalogo, non sono dati personali.</li>
-<li>Log tecnici e dati dei fornitori: secondo le regole di conservazione di ciascun fornitore. Apple conserva i dati delle transazioni per i propri obblighi, e RevenueCat conserva lo storico degli acquisti collegato al tuo precedente ID account finché non le chiediamo di eliminarlo.</li>
+<li>Log tecnici e dati dei fornitori: secondo le regole di conservazione di ciascun fornitore. Apple e Google conservano i dati delle transazioni per i propri obblighi, e RevenueCat conserva lo storico degli acquisti collegato al tuo precedente ID account finché non le chiediamo di eliminarlo.</li>
 </ul>
 
 <h2>Eliminare il tuo account</h2>
@@ -190,7 +190,7 @@ Italia<br>
 <p>Dopo la tua conferma, la richiesta viene inviata al nostro server, che elimina i dati collegati al tuo account e poi l'account stesso, compresa l'email di accesso. Solo quando il server conferma l'eliminazione l'app cancella dal telefono il tuo profilo, le risposte, la cronologia e i prodotti salvati. Se il server non riesce a completare l'eliminazione, non viene rimosso nulla e l'app te lo comunica, così puoi riprovare. Sul telefono restano solo alcune impostazioni tecniche dell'app, senza le tue risposte né la tua cronologia: ad esempio i tipi di prodotto che hai confermato per un codice a barre, l'identificativo tecnico usato per gli acquisti e lo stato dell'abbonamento. Si cancellano eliminando l'app.</p>
 <p>L'eliminazione dell'account non rimuove lo storico degli acquisti che RevenueCat conserva per il tuo precedente ID account. Se vuoi che venga rimosso anche quello, scrivi a <a href="mailto:cellyskinfood@gmail.com">cellyskinfood@gmail.com</a> e chiederemo a RevenueCat di eliminarlo.</p>
 <div class="note">
-<p><strong>Eliminare il tuo account Celly non annulla il tuo abbonamento.</strong> È Apple ad addebitarti il costo, e solo Apple può interrompere gli addebiti. Su iPhone, annulla l'abbonamento da <em>Impostazioni → il tuo nome → Abbonamenti</em>. Se elimini l'account senza annullare l'abbonamento, Apple continuerà ad addebitarti il costo.</p>
+<p><strong>Eliminare il tuo account Celly non annulla il tuo abbonamento.</strong> Sono Apple o Google ad addebitarti il costo, e solo loro possono interrompere gli addebiti. Su iPhone, annulla l'abbonamento da <em>Impostazioni → il tuo nome → Abbonamenti</em>; su Android, dall'app <em>Google Play → Pagamenti e abbonamenti → Abbonamenti</em>. Se elimini l'account senza annullare l'abbonamento, continuerai a pagarlo.</p>
 </div>
 
 <h2>Eliminare solo i dati sul telefono</h2>
