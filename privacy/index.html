@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Celly Privacy Policy</title>
-<meta name="description" content="Privacy Policy for the Celly app by Eftel Studio. Last updated 6 December 2026.">
+<meta name="description" content="Privacy Policy for the Celly app by Eftel Studio. Last updated 7 December 2026.">
 <link rel="canonical" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/">
 <link rel="alternate" hreflang="en" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/">
 <link rel="alternate" hreflang="it" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/it/">
@@ -52,7 +52,7 @@
 </div>
 
 <h1>Celly Privacy Policy</h1>
-<p class="updated">Last updated: 6 December 2026</p>
+<p class="updated">Last updated: 7 December 2026</p>
 
 <p>This policy explains what data the Celly mobile application uses, why, where it goes, and what you can ask us to do about it. It describes the app as it actually behaves, not as a general template.</p>
 
@@ -120,7 +120,7 @@ Italy<br>
 <p>The Google ML Kit components that read text (and, on Android, barcodes) on the phone, together with the GoogleDataTransport library they rely on, may send <strong>diagnostic, performance and usage information to Google</strong> about how those components work. According to Google, this information is not linked to your identity and is not used for tracking. It does not contain your photos or your answers.</p>
 
 <h2>Product photos and external links</h2>
-<p>To show product photos, the phone downloads them from our storage (Supabase) or from Open Beauty Facts: as with any web page, those servers see your device's IP address.</p>
+<p>To show product photos, the phone downloads them from our catalogue photo storage, hosted by <strong>Cloudflare</strong> (R2 service), or from Open Beauty Facts. The phone only asks for the photo: it does not send your account ID, your email or any other profile data. As with any web page, those servers do see the technical data of the request: your device's IP address, the time, the address of the requested photo and the technical information the phone sends with every request (for example the type of app or system). Cloudflare processes this data on our behalf, to deliver the photos and protect the service, on the basis of our legitimate interest (see below). Cloudflare runs a network of servers in many countries, including outside the European Economic Area.</p>
 <p>Links to recall notices (the European Commission's Safety Gate), to sources and to Open Beauty Facts pages open in the browser: from then on, the privacy policy of the site you visit applies.</p>
 
 <h2>Recalls</h2>
@@ -158,11 +158,12 @@ Italy<br>
 <div class="scroll">
 <table>
 <tr><th>Service</th><th>Role</th><th>What it receives</th></tr>
-<tr><td>Supabase</td><td>Our server: authentication, server functions, catalogue and product photo storage</td><td>Your account ID, your sign-in email if you link Apple or Google, the requests described above (used only to answer) and technical logs</td></tr>
+<tr><td>Supabase</td><td>Our server: authentication, server functions and catalogue</td><td>Your account ID, your sign-in email if you link Apple or Google, the requests described above (used only to answer) and technical logs</td></tr>
 <tr><td>RevenueCat</td><td>Status of subscriptions, free trials and entitlements</td><td>Your account ID, purchase status and technical store information</td></tr>
 <tr><td>Apple</td><td>App distribution on iPhone, payments, optional sign-in on iPhone</td><td>Payment data (never shared with us), sign-in tokens</td></tr>
 <tr><td>Google Play</td><td>App distribution on Android, payments, review prompt</td><td>Payment data (never shared with us)</td></tr>
 <tr><td>Google</td><td>On-device reading of label text and, on Android, barcodes (ML Kit); optional sign-in with Google (Android only)</td><td>Diagnostic data of the components, not linked to you; for sign-in on Android, your email and basic Google profile data; Google's sign-in component may collect other data for Google (device, usage, approximate location)</td></tr>
+<tr><td>Cloudflare</td><td>Storage and delivery of catalogue product photos (Cloudflare R2)</td><td>The technical data of the request when the phone downloads a photo: IP address, time, requested photo, technical device information. No account identifier</td></tr>
 <tr><td>Open Beauty Facts</td><td>Collaborative database of cosmetic products, queried by our server</td><td>A barcode, without any account identifier; the phone's IP address when it downloads a photo</td></tr>
 </table>
 </div>
@@ -172,7 +173,7 @@ Italy<br>
 <p>Where the GDPR applies, we rely on the following:</p>
 <ul>
 <li><strong>Performance of a contract</strong> (Article 6(1)(b)): creating and keeping your account, providing the features you ask for (scanning, score, alternatives, recalls) and unlocking a subscription you bought.</li>
-<li><strong>Legitimate interest</strong> (Article 6(1)(f)): keeping the service working and secure and keeping technical logs. You can object at any time by writing to the contact address above.</li>
+<li><strong>Legitimate interest</strong> (Article 6(1)(f)): keeping the service working and secure, delivering product photos to you and keeping technical logs. You can object at any time by writing to the contact address above.</li>
 <li><strong>Your choice to provide information</strong>: the answers about your profile are given by you, stay on the phone and can be deleted whenever you like. Answers about allergies and skin reactions may concern your health: for this reason they stay only on the phone, we do not receive or keep them, and the server receives only ingredient groups without any identifier, used to answer and not stored.</li>
 </ul>
 

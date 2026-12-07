@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Informativa sulla privacy di Celly</title>
-<meta name="description" content="Informativa sulla privacy di Celly, l'app di Eftel Studio. Ultimo aggiornamento: 6 dicembre 2026.">
+<meta name="description" content="Informativa sulla privacy di Celly, l'app di Eftel Studio. Ultimo aggiornamento: 7 dicembre 2026.">
 <link rel="canonical" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/it/">
 <link rel="alternate" hreflang="en" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/">
 <link rel="alternate" hreflang="it" href="https://brothersmediaagency-spec.github.io/celly-legal/privacy/it/">
@@ -52,7 +52,7 @@
 </div>
 
 <h1>Informativa sulla privacy di Celly</h1>
-<p class="updated">Ultimo aggiornamento: 6 dicembre 2026</p>
+<p class="updated">Ultimo aggiornamento: 7 dicembre 2026</p>
 
 <p>Questa informativa spiega quali dati usa l'applicazione mobile Celly, per quale motivo, dove vengono inviati e che cosa puoi chiederci di farne. Descrive il funzionamento reale dell'app, non un modello generico.</p>
 
@@ -120,7 +120,7 @@ Italia<br>
 <p>I componenti di Google ML Kit che leggono sul telefono il testo (e, su Android, anche i codici a barre), insieme alla libreria GoogleDataTransport su cui si basano, possono inviare a <strong>Google informazioni diagnostiche, sulle prestazioni e sull'utilizzo</strong> relative al funzionamento di tali componenti. Secondo quanto dichiarato da Google, queste informazioni non sono collegate alla tua identità e non sono usate per il tracciamento. Non contengono le tue foto né le tue risposte.</p>
 
 <h2>Foto dei prodotti e collegamenti esterni</h2>
-<p>Per mostrarti le foto dei prodotti, il telefono le scarica dal nostro archivio (Supabase) o dall'archivio di Open Beauty Facts: come per ogni pagina web, quei server vedono l'indirizzo IP del tuo dispositivo.</p>
+<p>Per mostrarti le foto dei prodotti, il telefono le scarica dal nostro archivio delle foto del catalogo, ospitato da <strong>Cloudflare</strong> (servizio R2), o dall'archivio di Open Beauty Facts. Il telefono chiede solo la foto: non invia il tuo ID account, la tua email né altri dati del tuo profilo. Come per ogni pagina web, quei server vedono però i dati tecnici della richiesta: l'indirizzo IP del tuo dispositivo, l'orario, l'indirizzo della foto richiesta e le informazioni tecniche che il telefono invia con ogni richiesta (per esempio il tipo di app o di sistema). Cloudflare li tratta per nostro conto, per consegnare le foto e proteggere il servizio, sulla base del nostro legittimo interesse (vedi più sotto). Cloudflare usa una rete di server in molti Paesi, anche fuori dallo Spazio economico europeo.</p>
 <p>I collegamenti agli avvisi di richiamo (Safety Gate della Commissione europea), alle fonti e alle schede di Open Beauty Facts si aprono nel browser: da quel momento vale l'informativa del sito che visiti.</p>
 
 <h2>Richiami</h2>
@@ -158,11 +158,12 @@ Italia<br>
 <div class="scroll">
 <table>
 <tr><th>Servizio</th><th>Ruolo</th><th>Che cosa riceve</th></tr>
-<tr><td>Supabase</td><td>Il nostro server: autenticazione, funzioni server, catalogo e archivio delle foto dei prodotti</td><td>Il tuo ID account, l'email di accesso se colleghi Apple o Google, le richieste descritte sopra (usate solo per rispondere) e i log tecnici</td></tr>
+<tr><td>Supabase</td><td>Il nostro server: autenticazione, funzioni server e catalogo</td><td>Il tuo ID account, l'email di accesso se colleghi Apple o Google, le richieste descritte sopra (usate solo per rispondere) e i log tecnici</td></tr>
 <tr><td>RevenueCat</td><td>Stato di abbonamenti, prove gratuite e diritti di accesso</td><td>Il tuo ID account, lo stato degli acquisti e le informazioni tecniche dello store</td></tr>
 <tr><td>Apple</td><td>Distribuzione dell'app su iPhone, pagamenti, accesso facoltativo su iPhone</td><td>Dati di pagamento (mai condivisi con noi), token di accesso</td></tr>
 <tr><td>Google Play</td><td>Distribuzione dell'app su Android, pagamenti, richiesta di recensione</td><td>Dati di pagamento (mai condivisi con noi)</td></tr>
 <tr><td>Google</td><td>Lettura sul telefono del testo delle etichette e, su Android, dei codici a barre (ML Kit); accesso facoltativo con Google (solo su Android)</td><td>Dati diagnostici dei componenti, non collegati a te; per l'accesso su Android, la tua email e i dati essenziali del profilo Google; il componente di accesso di Google può raccogliere per Google altri dati (dispositivo, uso, posizione approssimativa)</td></tr>
+<tr><td>Cloudflare</td><td>Archivio e consegna delle foto dei prodotti del catalogo (Cloudflare R2)</td><td>I dati tecnici della richiesta quando il telefono scarica una foto: indirizzo IP, orario, foto richiesta, informazioni tecniche del dispositivo. Nessun identificativo dell'account</td></tr>
 <tr><td>Open Beauty Facts</td><td>Database collaborativo di prodotti cosmetici, interrogato dal nostro server</td><td>Un codice a barre, senza alcun identificativo dell'account; l'indirizzo IP del telefono quando scarica una foto</td></tr>
 </table>
 </div>
@@ -172,7 +173,7 @@ Italia<br>
 <p>Quando si applica il GDPR, ci basiamo su quanto segue:</p>
 <ul>
 <li><strong>Esecuzione di un contratto</strong> (articolo 6, paragrafo 1, lettera b): creare e mantenere il tuo account, fornire le funzioni che chiedi (scansione, voto, alternative, richiami) e sbloccare un abbonamento che hai acquistato.</li>
-<li><strong>Legittimo interesse</strong> (articolo 6, paragrafo 1, lettera f): mantenere il servizio funzionante e sicuro e conservare i log tecnici. Puoi opporti in qualsiasi momento scrivendo all'indirizzo di contatto indicato sopra.</li>
+<li><strong>Legittimo interesse</strong> (articolo 6, paragrafo 1, lettera f): mantenere il servizio funzionante e sicuro, consegnarti le foto dei prodotti e conservare i log tecnici. Puoi opporti in qualsiasi momento scrivendo all'indirizzo di contatto indicato sopra.</li>
 <li><strong>La tua scelta di fornire le informazioni</strong>: le risposte sul tuo profilo le fornisci tu, restano sul telefono e le puoi cancellare quando vuoi. Le risposte su allergie e reazioni della pelle possono riguardare la tua salute: per questo restano solo sul telefono, noi non le riceviamo e non le conserviamo, e al server arrivano soltanto gruppi di ingredienti senza nessun identificativo, usati per rispondere e non salvati.</li>
 </ul>
 
